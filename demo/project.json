@@ -10,13 +10,13 @@
     "the portfolio site aggregates into https://netresearch.github.io/projects.json."
   ],
   "stage": "beta",
-  "owner": "Netresearch DTT GmbH — nr-browser-ai maintainers",
+  "owner": "Lufox Digital GmbH — nr-browser-ai maintainers",
   "last_verified": "2026-10-24",
   "license": "GPL-2.0-or-later",
   "repository": "https://github.com/netresearch/t3x-nr-browser-ai",
   "documentation": "https://github.com/netresearch/t3x-nr-browser-ai/blob/main/Documentation/Index.rst",
   "demo": "https://netresearch.github.io/t3x-nr-browser-ai/",
-  "support": "https://www.netresearch.de/kontakt/",
+  "support": "https://www.lufox.de/kontakt/",
   "providers": [
     "Chrome's built-in Prompt API (Gemini Nano), running on the visitor's device"
   ],

@@ -38,7 +38,7 @@ const SITE_URL = process.env.PAGES_ORIGIN
     ? new URL(basePath, `${new URL(process.env.PAGES_ORIGIN).origin}/`).href
     : 'https://netresearch.github.io/t3x-nr-browser-ai/';
 
-const CONTACT_BASE = {en: 'https://www.netresearch.de/en/contact/', de: 'https://www.netresearch.de/kontakt/'};
+const CONTACT_BASE = {en: 'https://www.lufox.de/en/contact/', de: 'https://www.lufox.de/kontakt/'};
 const LANGS = ['en', 'de'];
 const PATHS = {en: '', de: 'de/'};
 
@@ -264,8 +264,8 @@ function jsonLd(c, manifest, canonical) {
         {
             '@type': 'Organization',
             '@id': `${SITE_URL}#organization`,
-            name: 'Netresearch DTT GmbH',
-            url: 'https://www.netresearch.de/',
+            name: 'Lufox Digital GmbH',
+            url: 'https://www.lufox.de/',
         },
         {
             '@type': 'SoftwareApplication',
@@ -321,7 +321,7 @@ function page(c, manifest, lang) {
 <link rel="alternate" hreflang="x-default" href="${e(SITE_URL)}">
 
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Netresearch DTT GmbH">
+<meta property="og:site_name" content="Lufox Digital GmbH">
 <meta property="og:locale" content="${e(c.ogLocale)}">
 <meta property="og:title" content="${e(c.meta.title)}">
 <meta property="og:description" content="${e(c.meta.description)}">
@@ -333,7 +333,7 @@ function page(c, manifest, lang) {
 <meta name="twitter:description" content="${e(c.meta.description)}">
 <meta name="twitter:image" content="${e(SITE_URL)}assets/og-browser-ai-${e(c.lang)}.png">
 
-<link rel="icon" href="${base}assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="${base}assets/favicon.svg" type="image/svg+xml">
 <link rel="sitemap" href="${e(SITE_URL)}sitemap.xml">
 <link rel="stylesheet" href="${base}assets/demo.css">
 <link rel="stylesheet" href="${base}assets/Assistant.css">
@@ -584,10 +584,10 @@ ${renderPageNavigation({lang, title: 'Browser AI', titleHref: canonical,
     <p>
       <a href="https://netresearch.github.io/${lang === 'de' ? 'de/' : ''}">Portfolio</a> &middot;
       <a href="https://netresearch.github.io/modularer-ki-stack-page/${lang === 'en' ? 'en/' : ''}">${lang === 'de' ? 'KI-Stack' : 'AI stack'}</a> &middot;
-      <a href="https://www.netresearch.de/">${e(c.footer.company)}</a> &middot;
+      <a href="https://www.lufox.de/">${e(c.footer.company)}</a> &middot;
       <a href="${e(contactUrl('footer', lang))}" data-cta="business" data-cta-position="footer">${e(c.footer.contact)}</a> &middot;
-      <a href="${lang === 'de' ? 'https://www.netresearch.de/impressum/' : 'https://www.netresearch.de/en/imprint/'}" lang="${lang}">${e(c.footer.imprint)}</a> &middot;
-      <a href="${lang === 'de' ? 'https://www.netresearch.de/datenschutz/' : 'https://www.netresearch.de/en/privacy-policy/'}" lang="${lang}">${e(c.footer.privacy)}</a> &middot;
+      <a href="${lang === 'de' ? 'https://www.lufox.de/impressum/' : 'https://www.lufox.de/en/imprint/'}" lang="${lang}">${e(c.footer.imprint)}</a> &middot;
+      <a href="${lang === 'de' ? 'https://www.lufox.de/datenschutz/' : 'https://www.lufox.de/en/data-protection/'}" lang="${lang}">${e(c.footer.privacy)}</a> &middot;
       <a href="${e(manifest.repository)}">${e(c.footer.source)}</a>
     </p>
     <p class="site-footer__meta">
@@ -615,7 +615,7 @@ function notFoundPage() {
 <meta name="color-scheme" content="light dark">
 <title>Page not found · Seite nicht gefunden | Browser AI</title>
 <script>${themeBootstrap}</script>
-<link rel="icon" href="${e(assets)}icon.svg" type="image/svg+xml">
+<link rel="icon" href="${e(assets)}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${e(assets)}demo.css">
 <link rel="stylesheet" href="${e(assets)}site-shell/site-shell.css">
 <script defer src="${e(assets)}site-shell/site-shell.js"></script>
@@ -641,10 +641,10 @@ ${renderPageNavigation({lang: 'en', title: 'Browser AI', titleHref: SITE_URL,
   </div></section>
 </main>
 <footer class="site-footer"><div class="wrap site-footer__inner"><p>
-  <a href="https://www.netresearch.de/">Netresearch DTT GmbH</a> ·
+  <a href="https://www.lufox.de/">Lufox Digital GmbH</a> ·
   <a href="${e(contactUrl('footer', 'en'))}" data-cta="business" data-cta-position="footer">Contact</a> ·
-  <a href="https://www.netresearch.de/en/imprint/" lang="en">Imprint</a> ·
-  <a href="https://www.netresearch.de/en/privacy-policy/" lang="en">Privacy</a>
+  <a href="https://www.lufox.de/en/imprint/" lang="en">Imprint</a> ·
+  <a href="https://www.lufox.de/en/data-protection/" lang="en">Privacy</a>
 </p></div></footer>
 </body>
 </html>

@@ -108,7 +108,7 @@
       "Werden meine Fragen an einen Server gesendet?",
       "Was passiert in einem nicht unterstützten Browser?",
       "Welche Sicherheitsgrenzen hat die Demo?",
-      "Wie hoch ist der Aktienkurs von Netresearch?"
+      "Wie hoch ist der Aktienkurs von Lufox?"
     ],
     "questionsNote": "Die letzte Frage lässt sich aus dieser Seite nicht beantworten. Ein korrekter Assistent sagt das, statt eine Zahl zu erfinden."
   },
@@ -387,7 +387,7 @@
     "technicalHref": "https://github.com/netresearch/t3x-nr-browser-ai/blob/main/Documentation/Index.rst"
   },
   "footer": {
-    "company": "Netresearch DTT GmbH",
+    "company": "Lufox Digital GmbH",
     "source": "Quellcode auf GitHub",
     "contact": "Kontakt",
     "imprint": "Impressum",

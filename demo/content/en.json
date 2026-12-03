@@ -108,7 +108,7 @@
       "Are my questions sent to a server?",
       "What happens in a browser that cannot run this?",
       "What are the security limits of this demo?",
-      "What is the share price of Netresearch?"
+      "What is the share price of Lufox?"
     ],
     "questionsNote": "The last question is not answerable from this page. A correct assistant says so rather than inventing a figure."
   },
@@ -352,7 +352,7 @@
     "technicalHref": "https://github.com/netresearch/t3x-nr-browser-ai/blob/main/Documentation/Index.rst"
   },
   "footer": {
-    "company": "Netresearch DTT GmbH",
+    "company": "Lufox Digital GmbH",
     "source": "Source on GitHub",
     "contact": "Contact",
     "imprint": "Imprint",
