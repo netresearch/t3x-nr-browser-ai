@@ -1,0 +1,1 @@
+- The standalone page header under `demo/site-shell/` uses the Lufox colours and fonts (Manrope, IBM Plex Sans), synced from the shared site shell in netresearch/netresearch.github.io; the demo ships both fonts with their OFL licences.

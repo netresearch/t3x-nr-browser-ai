@@ -38,6 +38,11 @@ const FILES = [
     ['node_modules/@fontsource/raleway/files/raleway-latin-700-normal.woff2', 'fonts/raleway-latin-700-normal.woff2'],
     ['node_modules/@fontsource/open-sans/files/open-sans-latin-400-normal.woff2', 'fonts/open-sans-latin-400-normal.woff2'],
     ['node_modules/@fontsource/open-sans/files/open-sans-latin-600-normal.woff2', 'fonts/open-sans-latin-600-normal.woff2'],
+    ['node_modules/@fontsource/manrope/files/manrope-latin-700-normal.woff2', 'fonts/manrope-latin-700-normal.woff2'],
+    ['node_modules/@fontsource/manrope/LICENSE', 'fonts/manrope-OFL.txt'],
+    ['node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2', 'fonts/ibm-plex-sans-latin-400-normal.woff2'],
+    ['node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-600-normal.woff2', 'fonts/ibm-plex-sans-latin-600-normal.woff2'],
+    ['node_modules/@fontsource/ibm-plex-sans/LICENSE', 'fonts/ibm-plex-sans-OFL.txt'],
 ];
 
 await rm(output, {recursive: true, force: true});
