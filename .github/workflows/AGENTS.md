@@ -27,8 +27,8 @@ contract. `checks.yml` is drift-enforced against the org template
 ## Commands
 
 ```bash
-gh workflow list -R netresearch/t3x-nr-browser-ai
-gh pr checks <nr> -R netresearch/t3x-nr-browser-ai
+gh workflow list -R lufox-digital/t3x-nr-browser-ai
+gh pr checks <nr> -R lufox-digital/t3x-nr-browser-ai
 bash Build/Scripts/verify-harness.sh   # what harness-verify.yml runs
 ```
 

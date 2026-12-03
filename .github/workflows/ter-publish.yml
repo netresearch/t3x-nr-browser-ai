@@ -28,7 +28,7 @@ permissions: {}
 
 jobs:
   publish-to-ter:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/publish-to-ter.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/publish-to-ter.yml@main
     with:
       force-republish: ${{ inputs.force-republish }}
       tags: ${{ inputs.tags }}
