@@ -28,7 +28,7 @@ const FILES = [
     ['demo/site-shell/site-shell.css', 'assets/site-shell/site-shell.css'],
     ['demo/site-shell/site-shell.js', 'assets/site-shell/site-shell.js'],
     ['demo/site-shell/theme-bootstrap.js', 'assets/site-shell/theme-bootstrap.js'],
-    ['demo/site-shell/netresearch-symbol-only.svg', 'assets/site-shell/netresearch-symbol-only.svg'],
+    ['demo/site-shell/lufox-symbol-only.svg', 'assets/site-shell/lufox-symbol-only.svg'],
     ['demo/og-browser-ai-en.png', 'assets/og-browser-ai-en.png'],
     ['demo/og-browser-ai-de.png', 'assets/og-browser-ai-de.png'],
     ['Resources/Public/JavaScript/Assistant.js', 'assets/Assistant.js'],
