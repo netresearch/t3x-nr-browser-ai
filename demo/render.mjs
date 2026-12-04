@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
-// SPDX-FileCopyrightText: Netresearch DTT GmbH
+// SPDX-FileCopyrightText: Lufox Digital GmbH
 /**
  * Renders the demo page from content files and the project manifest.
  *
@@ -36,7 +36,7 @@ const baseSegments = (process.env.PAGES_BASE_PATH ?? '/').split('/').filter(Bool
 const basePath = baseSegments ? `${baseSegments}/` : '/';
 const SITE_URL = process.env.PAGES_ORIGIN
     ? new URL(basePath, `${new URL(process.env.PAGES_ORIGIN).origin}/`).href
-    : 'https://netresearch.github.io/t3x-nr-browser-ai/';
+    : 'https://lufox-digital.github.io/t3x-nr-browser-ai/';
 
 const CONTACT_BASE = {en: 'https://www.lufox.de/en/contact/', de: 'https://www.lufox.de/kontakt/'};
 const LANGS = ['en', 'de'];
@@ -582,8 +582,8 @@ ${renderPageNavigation({lang, title: 'Browser AI', titleHref: canonical,
 <footer class="site-footer">
   <div class="wrap site-footer__inner">
     <p>
-      <a href="https://netresearch.github.io/${lang === 'de' ? 'de/' : ''}">Portfolio</a> &middot;
-      <a href="https://netresearch.github.io/modularer-ki-stack-page/${lang === 'en' ? 'en/' : ''}">${lang === 'de' ? 'KI-Stack' : 'AI stack'}</a> &middot;
+      <a href="https://lufox-digital.github.io/${lang === 'de' ? 'de/' : ''}">Portfolio</a> &middot;
+      <a href="https://lufox-digital.github.io/modularer-ki-stack-page/${lang === 'en' ? 'en/' : ''}">${lang === 'de' ? 'KI-Stack' : 'AI stack'}</a> &middot;
       <a href="https://www.lufox.de/">${e(c.footer.company)}</a> &middot;
       <a href="${e(contactUrl('footer', lang))}" data-cta="business" data-cta-position="footer">${e(c.footer.contact)}</a> &middot;
       <a href="${lang === 'de' ? 'https://www.lufox.de/impressum/' : 'https://www.lufox.de/en/imprint/'}" lang="${lang}">${e(c.footer.imprint)}</a> &middot;

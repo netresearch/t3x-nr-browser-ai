@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 set -euo pipefail
 
@@ -59,7 +59,7 @@ foreach ($expectedTypo3Packages as $packageName) {
 if (!str_starts_with($composer["description"] ?? "", "Browser AI - ")) {
     throw new RuntimeException("Composer description must start with the extension title and \" - \"");
 }
-if (($composer["authors"][0]["email"] ?? null) !== "typo3@netresearch.de") {
+if (($composer["authors"][0]["email"] ?? null) !== "typo3@lufox.de") {
     throw new RuntimeException("Unexpected Composer author email");
 }
 ' "${repository_root}/composer.json"
@@ -192,7 +192,7 @@ $configuration = $EM_CONF[$_EXTKEY] ?? null;
 if (!is_array($configuration)) {
     throw new RuntimeException("TYPO3 extension metadata is missing");
 }
-if (($configuration["author_company"] ?? null) !== "Netresearch DTT GmbH") {
+if (($configuration["author_company"] ?? null) !== "Lufox Digital GmbH") {
     throw new RuntimeException("Unexpected author company");
 }
 if (($configuration["constraints"]["depends"]["typo3"] ?? null) !== "12.4.0-14.3.99") {

@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security policy
 
 ## Supported versions
@@ -11,9 +11,9 @@ maintained ELTS or otherwise security-patched distribution.
 ## Reporting a vulnerability
 
 Do not disclose a vulnerability in a public issue. Use GitHub's
-[private vulnerability reporting](https://github.com/netresearch/t3x-nr-browser-ai/security/advisories/new).
+[private vulnerability reporting](https://github.com/lufox-digital/t3x-nr-browser-ai/security/advisories/new).
 Include the affected version, reproduction steps, impact and any proposed
-mitigation. Netresearch will acknowledge the report and coordinate disclosure.
+mitigation. Lufox will acknowledge the report and coordinate disclosure.
 
 ## Trust boundaries
 

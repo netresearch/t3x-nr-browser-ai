@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -27,7 +27,7 @@ Browser AI
    en
 
 :Author:
-   Netresearch DTT GmbH
+   Lufox Digital GmbH
 
 :License:
    This document is published under the
@@ -38,7 +38,7 @@ Browser AI
 
 ----
 
-Netresearch Browser AI adds a frontend question-and-answer dialogue grounded in
+Lufox Browser AI adds a frontend question-and-answer dialogue grounded in
 content of the currently open page. Chrome 148 or newer runs Gemini Nano on
 the visitor's device through the built-in Prompt API.
 
@@ -48,8 +48,8 @@ context, but the implemented scope is deliberately the current page only.
 
 .. tip::
 
-   A running demo is available at `netresearch.github.io/t3x-nr-browser-ai
-   <https://netresearch.github.io/t3x-nr-browser-ai/>`__. It serves the
+   A running demo is available at `lufox-digital.github.io/t3x-nr-browser-ai
+   <https://lufox-digital.github.io/t3x-nr-browser-ai/>`__. It serves the
    distributable bundle and answers from the demo page's own content. Browsers
    without an on-device model see the fallback instead, which is the same path
    a visitor takes on a production site.
@@ -119,12 +119,12 @@ License and support
 
 The extension is licensed under GPL-2.0-or-later. Report defects through the
 `GitHub issue tracker
-<https://github.com/netresearch/t3x-nr-browser-ai/issues>`__.
+<https://github.com/lufox-digital/t3x-nr-browser-ai/issues>`__.
 Report vulnerabilities privately as described in the repository's
 ``SECURITY.md`` file.
 
 Developed and maintained by
-`Netresearch DTT GmbH <https://www.netresearch.de/>`__.
+`Lufox Digital GmbH <https://www.lufox.de/>`__.
 
 ----
 
@@ -133,7 +133,7 @@ Developed and maintained by
    :gap: 4
    :card-height: 100
 
-   .. card:: [n] A Netresearch extension
+   .. card:: [n] A Lufox extension
 
       .. image:: /Images/netresearch-underline.svg
          :alt:
@@ -143,5 +143,5 @@ Developed and maintained by
       Professional TYPO3 development, AI integration and enterprise
       consulting since 2002.
 
-      .. card-footer:: `netresearch.de <https://www.netresearch.de>`__
+      .. card-footer:: `lufox.de <https://www.lufox.de/>`__
          :button-style: btn btn-secondary stretched-link

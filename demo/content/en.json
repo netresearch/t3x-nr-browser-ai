@@ -126,7 +126,7 @@
     "fallback": "Without an available browser model, the form remains usable by hand. The weather query itself requires JavaScript. The linked demo and documentation are in English.",
     "href": "https://typo3-demo.netresearch.de/extensions/browser-ai-form-assistant",
     "label": "Open the form assistant demo",
-    "docsHref": "https://github.com/netresearch/t3x-nr-browser-ai/blob/main/Documentation/User/FormAssistant.rst",
+    "docsHref": "https://github.com/lufox-digital/t3x-nr-browser-ai/blob/main/Documentation/User/FormAssistant.rst",
     "docsLabel": "Read the form assistant configuration"
   },
   "fit": {
@@ -280,7 +280,7 @@
       }
     ],
     "docsLink": "Read the full privacy and trust-boundary documentation",
-    "docsHref": "https://github.com/netresearch/t3x-nr-browser-ai/blob/main/Documentation/Security/Privacy.rst",
+    "docsHref": "https://github.com/lufox-digital/t3x-nr-browser-ai/blob/main/Documentation/Security/Privacy.rst",
     "scope": "The flow below describes the page assistant. The form assistant instead queries a configured data source; the weather demo uses Open-Meteo, as described above."
   },
   "integration": {
@@ -327,19 +327,19 @@
       {
         "title": "nr-llm — the server-side complement",
         "body": "When a question spans the whole site, or needs a model this one cannot run, nr-llm is the controlled server-side path.",
-        "href": "https://netresearch.github.io/t3x-nr-llm/en/",
+        "href": "https://lufox-digital.github.io/t3x-nr-llm/en/",
         "label": "nr-llm"
       },
       {
         "title": "The modular AI stack",
         "body": "How security, control plane, assistance and channels fit together, and which layer this belongs to.",
-        "href": "https://netresearch.github.io/modularer-ki-stack-page/en/",
+        "href": "https://lufox-digital.github.io/modularer-ki-stack-page/en/",
         "label": "Modular AI stack"
       },
       {
         "title": "Documentation",
         "body": "Configuration, FlexForm fields, TypoScript constants and the privacy documentation.",
-        "href": "https://github.com/netresearch/t3x-nr-browser-ai/blob/main/Documentation/Index.rst",
+        "href": "https://github.com/lufox-digital/t3x-nr-browser-ai/blob/main/Documentation/Index.rst",
         "label": "Documentation"
       }
     ]
@@ -349,7 +349,7 @@
     "body": "We work through whether your pages and your audience fit this at all, what the fallback has to carry, and where a server-side path is needed instead.",
     "business": "Assess an on-device AI proof of concept",
     "technical": "Read the documentation",
-    "technicalHref": "https://github.com/netresearch/t3x-nr-browser-ai/blob/main/Documentation/Index.rst"
+    "technicalHref": "https://github.com/lufox-digital/t3x-nr-browser-ai/blob/main/Documentation/Index.rst"
   },
   "footer": {
     "company": "Lufox Digital GmbH",

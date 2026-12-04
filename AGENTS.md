@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- FOR AI AGENTS - Human readability is a side effect, not a goal -->
 <!-- Managed by agent: keep sections and order; edit content, not structure -->
 <!-- Last updated: 2026-08-19 | Last verified: 2026-08-19 -->
@@ -67,4 +67,4 @@ strict TypeScript, signed commits, DCO sign-off and Conventional Commits.
 - [Documentation/AGENTS.md](./Documentation/AGENTS.md) -- RST manual rendered for docs.typo3.org
 - [Resources/AGENTS.md](./Resources/AGENTS.md) -- TypeScript sources, Fluid templates, XLIFF, committed public assets
 - [.ddev/AGENTS.md](./.ddev/AGENTS.md) -- DDEV environment with parallel TYPO3 v12/v13/v14 installs
-- [.github/workflows/AGENTS.md](./.github/workflows/AGENTS.md) -- CI/CD workflows calling shared Netresearch reusables
+- [.github/workflows/AGENTS.md](./.github/workflows/AGENTS.md) -- CI/CD workflows calling shared Lufox reusables

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
     <file source-language="en" datatype="plaintext" original="EXT:nr_browser_ai/Configuration/Sets/NrBrowserAi/labels.xlf" date="2026-08-02T00:00:00Z" product-name="nr_browser_ai">
         <header/>
         <body>
             <trans-unit id="label">
-                <source>Netresearch Browser AI</source>
+                <source>Lufox Browser AI</source>
             </trans-unit>
             <trans-unit id="categories.browserAi">
                 <source>Browser AI assistant</source>
