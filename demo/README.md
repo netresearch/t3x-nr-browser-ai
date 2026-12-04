@@ -29,7 +29,7 @@ twice and stayed there while the extension moved to `0.4.0`.
 
 `render.mjs` merges these and writes `project-manifest.json` to the site root.
 The portfolio site aggregates it into
-<https://netresearch.github.io/projects.json>, so every Netresearch page that
+<https://netresearch.github.io/projects.json>, so every portfolio page that
 shows a status for nr-browser-ai reads it from there rather than restating it.
 
 ## The capability check
@@ -56,7 +56,7 @@ call, or any asset loaded from a third-party origin.
 
 ## Page navigation and appearance
 
-The shared Netresearch header provides the portfolio, projects, AI stack and
+The shared Lufox header provides the portfolio, projects, AI stack and
 impact routes, DE/EN links and an appearance disclosure with native System,
 Light and Dark radio buttons. The global menu uses native details on mobile;
 it remains usable without JavaScript. Escape closes an enhanced disclosure and

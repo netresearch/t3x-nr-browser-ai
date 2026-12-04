@@ -33,7 +33,7 @@ const FILES = [
     ['demo/og-browser-ai-de.png', 'assets/og-browser-ai-de.png'],
     ['Resources/Public/JavaScript/Assistant.js', 'assets/Assistant.js'],
     ['Resources/Public/Css/Assistant.css', 'assets/Assistant.css'],
-    ['Resources/Public/Icons/Extension.svg', 'assets/icon.svg'],
+    ['demo/favicon.svg', 'assets/favicon.svg'],
     ['node_modules/@fontsource/raleway/files/raleway-latin-600-normal.woff2', 'fonts/raleway-latin-600-normal.woff2'],
     ['node_modules/@fontsource/raleway/files/raleway-latin-700-normal.woff2', 'fonts/raleway-latin-700-normal.woff2'],
     ['node_modules/@fontsource/open-sans/files/open-sans-latin-400-normal.woff2', 'fonts/open-sans-latin-400-normal.woff2'],
