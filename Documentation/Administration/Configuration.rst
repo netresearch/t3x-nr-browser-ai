@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -23,7 +23,7 @@ Install and activate the extension:
    vendor/bin/typo3 extension:setup
 
 Load the extension's TypoScript by one of two routes, then add the
-**Netresearch Browser AI** content element to the page where the dialogue
+**Lufox Browser AI** content element to the page where the dialogue
 should appear.
 
 Site sets, on TYPO3 13.4 and 14.3, are the route to prefer: a site assembled
@@ -43,7 +43,7 @@ site itself. Either way the three settings below become editable per site under
 :guilabel:`Site Management > Sites > Settings`.
 
 On TYPO3 12.4, and on 13.4 sites that still use :sql:`sys_template`, include
-**Netresearch Browser AI** from the static TypoScript includes of the site's
+**Lufox Browser AI** from the static TypoScript includes of the site's
 root template instead.
 
 .. _administration-plugin-settings:
@@ -240,7 +240,7 @@ provider also needs an explicit collection, reduction and privacy design.
 Form assistant plugin
 =====================
 
-A second content element, **Netresearch Browser AI form assistant**, renders a
+A second content element, **Lufox Browser AI form assistant**, renders a
 parameter-rich form and offers it as a tool the on-device model can fill and
 run. It needs ``typo3/cms-form``, which the extension requires, and it
 loads through the same site set or static template as the first plugin.

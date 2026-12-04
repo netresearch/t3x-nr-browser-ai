@@ -1,11 +1,11 @@
 <p align="center">
-  <a href="https://www.netresearch.de/">
-    <img src="Resources/Public/Icons/Extension.svg" alt="Netresearch Browser AI" width="80" height="80">
+  <a href="https://www.lufox.de/">
+    <img src="Resources/Public/Icons/Extension.svg" alt="Lufox Browser AI" width="80" height="80">
   </a>
 </p>
 
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 <h1 align="center">Browser AI for TYPO3</h1>
 
@@ -14,13 +14,13 @@
 </p>
 
 <p align="center">
-  <a href="https://netresearch.github.io/t3x-nr-browser-ai/"><strong>Live demo</strong></a> —
+  <a href="https://lufox-digital.github.io/t3x-nr-browser-ai/"><strong>Live demo</strong></a> —
   runs the real bundle and answers from the demo page's own content.
   Without a supported browser it shows the extension's fallback instead.
 </p>
 
 <p align="center">
-  <a href="https://github.com/netresearch/t3x-nr-browser-ai/actions/workflows/ci.yml"><img src="https://github.com/netresearch/t3x-nr-browser-ai/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/lufox-digital/t3x-nr-browser-ai/actions/workflows/ci.yml"><img src="https://github.com/lufox-digital/t3x-nr-browser-ai/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://codecov.io/gh/netresearch/t3x-nr-browser-ai"><img src="https://codecov.io/gh/netresearch/t3x-nr-browser-ai/graph/badge.svg" alt="Codecov"></a>
   <a href="https://phpstan.org/"><img src="https://img.shields.io/badge/PHPStan-level%2010-brightgreen.svg" alt="PHPStan level 10"></a>
   <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-8.2%2B-blue.svg" alt="PHP 8.2+"></a>
@@ -67,11 +67,11 @@ Load the extension's TypoScript, by either route:
   itself. Its three settings are then editable per site under **Site
   Management › Sites › Settings**.
 - **Static template** (TYPO3 12.4, and 13.4 sites still using `sys_template`):
-  include **Netresearch Browser AI** in the site root template.
+  include **Lufox Browser AI** in the site root template.
 
-Then add the content element **Netresearch Browser AI** on a page and configure
+Then add the content element **Lufox Browser AI** on a page and configure
 its title, introduction, editor instruction, context selector and fallback. The
-second content element, **Netresearch Browser AI form assistant**, is described
+second content element, **Lufox Browser AI form assistant**, is described
 below.
 
 ## Configuration model
@@ -96,7 +96,7 @@ Detailed settings are in the
 
 ## Form assistant
 
-A second content element, **Netresearch Browser AI form assistant**, turns a
+A second content element, **Lufox Browser AI form assistant**, turns a
 sentence into a filled form and a real result. The chain is intent, structured
 output, tool call, action, answer: the request goes to the on-device model
 constrained by the form's own JSON Schema, the arguments that come back are
@@ -159,11 +159,11 @@ disposable TYPO3 12.4, 13.4 and 14.3 installations.
 ## Documentation, contributing and support
 
 - [TYPO3 manual](Documentation/Index.rst).
-- [Contribution guide](https://github.com/netresearch/t3x-nr-browser-ai/blob/main/CONTRIBUTING.md).
-- [Security policy](https://github.com/netresearch/t3x-nr-browser-ai/blob/main/SECURITY.md).
-- [Security assurance case](https://github.com/netresearch/t3x-nr-browser-ai/blob/main/docs/SECURITY-ASSURANCE.md): data flows, threat
+- [Contribution guide](https://github.com/lufox-digital/t3x-nr-browser-ai/blob/main/CONTRIBUTING.md).
+- [Security policy](https://github.com/lufox-digital/t3x-nr-browser-ai/blob/main/SECURITY.md).
+- [Security assurance case](https://github.com/lufox-digital/t3x-nr-browser-ai/blob/main/docs/SECURITY-ASSURANCE.md): data flows, threat
   model and how the code counters the weaknesses that apply.
-- [GitHub issues](https://github.com/netresearch/t3x-nr-browser-ai/issues).
+- [GitHub issues](https://github.com/lufox-digital/t3x-nr-browser-ai/issues).
 
 ## License
 
@@ -171,4 +171,4 @@ The extension source is licensed under GPL-2.0-or-later. See
 [LICENSE](LICENSE). The manual in `Documentation/` is licensed under
 [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Developed and maintained by [Netresearch DTT GmbH](https://www.netresearch.de/)
+Developed and maintained by [Lufox Digital GmbH](https://www.lufox.de/)

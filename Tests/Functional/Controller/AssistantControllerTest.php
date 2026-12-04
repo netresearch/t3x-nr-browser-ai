@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-browser-ai.
  *
  * SPDX-License-Identifier: GPL-2.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -188,7 +188,7 @@ final class AssistantControllerTest extends FunctionalTestCase
             $body,
         );
         self::assertStringContainsString('aria-atomic="true"', $body);
-        self::assertStringContainsString('Netresearch DTT GmbH', $body);
+        self::assertStringContainsString('Lufox Digital GmbH', $body);
         self::assertStringContainsString('/typo3conf/ext/nr_browser_ai/Resources/Public/Icons/Extension.svg', $body);
         self::assertStringContainsString('data-context-selector="main"', $body);
         self::assertStringContainsString('data-context-usage-limit="0.8"', $body);

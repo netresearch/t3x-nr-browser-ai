@@ -1,16 +1,16 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # AGENTS.md -- .github/workflows
 
 ## Overview
 
-Thin callers of shared Netresearch reusables plus two repo-local jobs.
+Thin callers of shared Lufox reusables plus two repo-local jobs.
 
 | Workflow | Purpose |
 |----------|---------|
-| `ci.yml` | Test matrix via `netresearch/typo3-ci-workflows/ci.yml`: PHP 8.2-8.6 x TYPO3 ^13.4/^14.3 (full), PHP 8.2-8.4 x ^12.4 (compat, reduced checks); `browser` job (typecheck, vitest+coverage, rebuild, `git diff --exit-code -- Resources/Public`); `repository` job running the contract scripts |
+| `ci.yml` | Test matrix via `lufox-digital/typo3-ci-workflows/ci.yml`: PHP 8.2-8.6 x TYPO3 ^13.4/^14.3 (full), PHP 8.2-8.4 x ^12.4 (compat, reduced checks); `browser` job (typecheck, vitest+coverage, rebuild, `git diff --exit-code -- Resources/Public`); `repository` job running the contract scripts |
 | `checks.yml` | Security/quality reusables (security, betterleaks, zizmor, fuzz, license-check, CodeQL, scorecard, dependency-review, pr-quality) feeding the single required `All security checks` gate |
 | `harness-verify.yml` | Agent-harness consistency via `Build/Scripts/verify-harness.sh` (exit 2 = warnings only, passes) |
 | `release.yml` / `ter-publish.yml` | Release and manual TER publishing reusables |
@@ -51,7 +51,7 @@ actually declares.
 
 ## PR checklist
 
-- [ ] New/changed `uses:` targets are Netresearch reusables or SHA-pinned actions
+- [ ] New/changed `uses:` targets are Lufox reusables or SHA-pinned actions
 - [ ] New job in `checks.yml` also appended to `gate.needs`
 - [ ] `zizmor` (part of checks.yml) passes on workflow changes
 - [ ] AGENTS.md files updated when commands or matrix change (harness drift check)
@@ -64,6 +64,6 @@ pinned checkout without credentials, no unneeded toolchain setup.
 ## When stuck
 
 The truth about what a matrix runs lives in the called reusable in
-`netresearch/typo3-ci-workflows`; read it before changing caller inputs.
+`lufox-digital/typo3-ci-workflows`; read it before changing caller inputs.
 Required-context questions: the ruleset requires `All security checks`, not
 individual jobs.

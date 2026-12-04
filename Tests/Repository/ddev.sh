@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 set -euo pipefail
 
@@ -131,8 +131,8 @@ assert_contains "$landing" '#FF4D00'
 assert_contains "$landing" '#585961'
 assert_contains "$landing" "'Raleway'"
 assert_contains "$landing" "'Open Sans'"
-assert_contains "$landing" 'https://www.netresearch.de/'
-assert_contains "$landing" 'Netresearch DTT GmbH'
+assert_contains "$landing" 'https://www.lufox.de/'
+assert_contains "$landing" 'Lufox Digital GmbH'
 assert_contains "$landing" 'admin'
 assert_contains "$landing" 'Joh316!!'
 assert_contains "$landing" ':focus-visible'

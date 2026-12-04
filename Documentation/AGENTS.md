@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # AGENTS.md -- Documentation
@@ -30,7 +30,7 @@ bash Tests/Repository/documentation.sh   # content contract (run from repo root)
   directory.
 - Keep documented claims in sync with the code: `documentation.sh` pins exact
   phrases (Chrome 148, 22 GB, fallback behaviour, privacy statement, CC BY 4.0
-  licensing of the docs, the Netresearch attribution block in `Index.rst`).
+  licensing of the docs, the Lufox attribution block in `Index.rst`).
 - Never place symlinks inside `Documentation/` -- the docs renderer (Flysystem)
   rejects symbolic links, which is why `CLAUDE.md` here is a regular file.
 

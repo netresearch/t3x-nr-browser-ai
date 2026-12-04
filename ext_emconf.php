@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-browser-ai.
  *
  * SPDX-License-Identifier: GPL-2.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -14,9 +14,9 @@ $EM_CONF['nr_browser_ai'] = [
     'title' => 'Browser AI',
     'description' => 'On-device AI assistant that answers questions about the current page, powered by Chrome built-in AI.',
     'category' => 'plugin',
-    'author' => 'Netresearch DTT GmbH',
-    'author_email' => 'typo3@netresearch.de',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author' => 'Lufox Digital GmbH',
+    'author_email' => 'typo3@lufox.de',
+    'author_company' => 'Lufox Digital GmbH',
     'state' => 'beta',
     'version' => '0.9.0',
     'constraints' => [

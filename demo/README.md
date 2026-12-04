@@ -1,8 +1,8 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Demo page
 
-Published at <https://netresearch.github.io/t3x-nr-browser-ai/>. English at the
+Published at <https://lufox-digital.github.io/t3x-nr-browser-ai/>. English at the
 site root, German at `/de/`.
 
 ```bash
@@ -29,7 +29,7 @@ twice and stayed there while the extension moved to `0.4.0`.
 
 `render.mjs` merges these and writes `project-manifest.json` to the site root.
 The portfolio site aggregates it into
-<https://netresearch.github.io/projects.json>, so every portfolio page that
+<https://lufox-digital.github.io/projects.json>, so every portfolio page that
 shows a status for nr-browser-ai reads it from there rather than restating it.
 
 ## The capability check

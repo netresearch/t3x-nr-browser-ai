@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
-// SPDX-FileCopyrightText: Netresearch DTT GmbH
+// SPDX-FileCopyrightText: Lufox Digital GmbH
 import {describe, expect, it, vi} from 'vitest';
 
 import {BrowserLanguageModelAdapter} from '../../../Resources/Private/TypeScript/ai/BrowserLanguageModelAdapter';

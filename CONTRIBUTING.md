@@ -1,14 +1,14 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Contributing
 
-Thank you for improving Netresearch Browser AI. Please discuss large scope or
+Thank you for improving Lufox Browser AI. Please discuss large scope or
 architecture changes in a GitHub issue before implementation.
 
 ## Development setup
 
 ```bash
-git clone https://github.com/netresearch/t3x-nr-browser-ai.git
+git clone https://github.com/lufox-digital/t3x-nr-browser-ai.git
 cd t3x-nr-browser-ai
 ddev start
 ddev install-all
@@ -56,20 +56,20 @@ All commits must be cryptographically signed and carry a DCO sign-off: `git comm
 
 ## Governance and policies
 
-This extension follows the organisation-wide Netresearch policies:
+This extension follows the organisation-wide Lufox policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and conflicts resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and excluded work for the next twelve months.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): which vulnerability, licence and static-analysis findings must be fixed, by when, and how exceptions are recorded.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management): where project, CI and release credentials are stored, who may use them, and how they are rotated or revoked.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): the people and teams with administrative or write access to this repository.
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and conflicts resolved.
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): planned and excluded work for the next twelve months.
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): which vulnerability, licence and static-analysis findings must be fixed, by when, and how exceptions are recorded.
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management): where project, CI and release credentials are stored, who may use them, and how they are rotated or revoked.
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): the people and teams with administrative or write access to this repository.
 
 What the extension guarantees in terms of security, and what it does not, is
 described in [docs/SECURITY-ASSURANCE.md](docs/SECURITY-ASSURANCE.md).
 
 These checks run on every pull request:
 
-- `.github/workflows/checks.yml`: Composer Audit and Opengrep (through `security.yml` of netresearch/typo3-ci-workflows), Dependency Review, the PHP licence audit (`license-check.yml`), CodeQL for JavaScript/TypeScript and the workflows, Betterleaks secret scanning and zizmor. Its `fuzz` job looks for the PHPUnit configuration `Build/phpunit.xml` (the reusable workflow's default), which this repository does not have, and so runs no fuzz tests. The `pr-quality` job (`pr-quality.yml` of netresearch/.github) reports the size of the pull request and, depending on the author's repository role, approves it. The `All security checks` job fails when any of these jobs failed or was cancelled.
+- `.github/workflows/checks.yml`: Composer Audit and Opengrep (through `security.yml` of lufox-digital/typo3-ci-workflows), Dependency Review, the PHP licence audit (`license-check.yml`), CodeQL for JavaScript/TypeScript and the workflows, Betterleaks secret scanning and zizmor. Its `fuzz` job looks for the PHPUnit configuration `Build/phpunit.xml` (the reusable workflow's default), which this repository does not have, and so runs no fuzz tests. The `pr-quality` job (`pr-quality.yml` of lufox-digital/.github) reports the size of the pull request and, depending on the author's repository role, approves it. The `All security checks` job fails when any of these jobs failed or was cancelled.
 - `.github/workflows/ci.yml`: PHP lint, code style, PHPStan, Rector, unit and functional tests and the documentation render on the supported PHP and TYPO3 versions; the browser job type-checks the TypeScript, runs the Vitest suites with coverage and fails when the committed files in `Resources/Public` differ from a fresh build; `Tests/Repository/metadata.sh` and `Tests/Repository/documentation.sh`. Each of the two calls of the reusable workflow (TYPO3 13.4/14.3, and the reduced TYPO3 12.4 compatibility run) reports an `All CI checks` job that fails when one of its PHP jobs failed or was cancelled; the browser and repository jobs report on their own.
 - `.github/workflows/harness-verify.yml` and `.github/workflows/check-template-drift.yml`: agent harness consistency and drift from the shared typo3-extension template.
 

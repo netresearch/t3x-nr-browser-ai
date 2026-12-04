@@ -7,15 +7,15 @@
     "was at 0.4.0; that is the failure mode this split removes.",
     "",
     "The build publishes the merged result at <site>/project-manifest.json, which",
-    "the portfolio site aggregates into https://netresearch.github.io/projects.json."
+    "the portfolio site aggregates into https://lufox-digital.github.io/projects.json."
   ],
   "stage": "beta",
   "owner": "Lufox Digital GmbH — nr-browser-ai maintainers",
   "last_verified": "2026-10-24",
   "license": "GPL-2.0-or-later",
-  "repository": "https://github.com/netresearch/t3x-nr-browser-ai",
-  "documentation": "https://github.com/netresearch/t3x-nr-browser-ai/blob/main/Documentation/Index.rst",
-  "demo": "https://netresearch.github.io/t3x-nr-browser-ai/",
+  "repository": "https://github.com/lufox-digital/t3x-nr-browser-ai",
+  "documentation": "https://github.com/lufox-digital/t3x-nr-browser-ai/blob/main/Documentation/Index.rst",
+  "demo": "https://lufox-digital.github.io/t3x-nr-browser-ai/",
   "support": "https://www.lufox.de/kontakt/",
   "providers": [
     "Chrome's built-in Prompt API (Gemini Nano), running on the visitor's device"
@@ -26,28 +26,28 @@
       "label": "Answers scoped to the current page",
       "detail": "A configurable region of the page is the only source; the model is instructed to say so when an answer is not in it.",
       "state": "implemented",
-      "evidence": "https://github.com/netresearch/t3x-nr-browser-ai/blob/main/Documentation/Index.rst"
+      "evidence": "https://github.com/lufox-digital/t3x-nr-browser-ai/blob/main/Documentation/Index.rst"
     },
     {
       "id": "no-endpoint",
       "label": "No chat endpoint of its own",
       "detail": "The page assistant defines no chat endpoint, database table, cookie, local storage or telemetry.",
       "state": "implemented",
-      "evidence": "https://github.com/netresearch/t3x-nr-browser-ai/blob/main/Documentation/Security/Privacy.rst"
+      "evidence": "https://github.com/lufox-digital/t3x-nr-browser-ai/blob/main/Documentation/Security/Privacy.rst"
     },
     {
       "id": "editor-fallback",
       "label": "Editor-chosen fallback content",
       "detail": "Visitors whose browser cannot run the model see a content element the editor picked, not an error.",
       "state": "implemented",
-      "evidence": "https://github.com/netresearch/t3x-nr-browser-ai/blob/main/Documentation/Index.rst"
+      "evidence": "https://github.com/lufox-digital/t3x-nr-browser-ai/blob/main/Documentation/Index.rst"
     },
     {
       "id": "safe-rendering",
       "label": "Model output cannot inject markup",
       "detail": "Answers are built with DOM APIs only; a restricted Markdown subset becomes elements, everything else stays literal text.",
       "state": "implemented",
-      "evidence": "https://github.com/netresearch/t3x-nr-browser-ai/blob/main/Resources/Public/JavaScript/Assistant.js"
+      "evidence": "https://github.com/lufox-digital/t3x-nr-browser-ai/blob/main/Resources/Public/JavaScript/Assistant.js"
     }
   ],
   "security_controls": [
@@ -88,17 +88,17 @@
     {
       "type": "code",
       "label": "Source",
-      "url": "https://github.com/netresearch/t3x-nr-browser-ai"
+      "url": "https://github.com/lufox-digital/t3x-nr-browser-ai"
     },
     {
       "type": "docs",
       "label": "Privacy and trust boundaries",
-      "url": "https://github.com/netresearch/t3x-nr-browser-ai/blob/main/Documentation/Security/Privacy.rst"
+      "url": "https://github.com/lufox-digital/t3x-nr-browser-ai/blob/main/Documentation/Security/Privacy.rst"
     },
     {
       "type": "release",
       "label": "Releases",
-      "url": "https://github.com/netresearch/t3x-nr-browser-ai/releases"
+      "url": "https://github.com/lufox-digital/t3x-nr-browser-ai/releases"
     },
     {
       "type": "demo",
