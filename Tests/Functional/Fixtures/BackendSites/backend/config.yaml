@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 # FormEngine resolves the language of the edited record from its site, so the
 # backend tests need one that declares a language; the frontend tests use a
