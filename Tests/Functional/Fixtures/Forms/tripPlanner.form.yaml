@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 # A form as the TYPO3 form editor writes it: generated identifiers with hyphens,
 # a description on one element, a radio group and a second page.
